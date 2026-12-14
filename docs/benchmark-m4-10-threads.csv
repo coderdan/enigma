@@ -1,0 +1,16 @@
+cpu,profile,threads,run,candidates,elapsed_ms,matches
+"Apple M4",release,10,1,1054560,3.722625,1
+"Apple M4",release,10,2,1054560,3.757750,1
+"Apple M4",release,10,3,1054560,3.769708,1
+"Apple M4",release,10,4,1054560,3.755500,1
+"Apple M4",release,10,5,1054560,3.759750,1
+"Apple M4",release,10,6,1054560,3.694542,1
+"Apple M4",release,10,7,1054560,3.818167,1
+"Apple M4",release,10,8,1054560,3.727333,1
+"Apple M4",release,10,9,1054560,3.896459,1
+"Apple M4",release,10,10,1054560,3.738875,1
+"Apple M4",release,10,11,1054560,3.835084,1
+"Apple M4",release,10,12,1054560,3.746291,1
+"Apple M4",release,10,13,1054560,3.792458,1
+"Apple M4",release,10,14,1054560,3.730791,1
+"Apple M4",release,10,15,1054560,3.744292,1
