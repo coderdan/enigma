@@ -1,6 +1,12 @@
 # Enigma on an M4
 
-A Rust terminal app that encrypts a message with an Enigma I simulator, searches its rotor settings, and recovers the message.
+Enigma was a cipher machine that the German armed forces used to encrypt messages before and during the Second World War.
+It looked like a typewriter. Each key press sent an electric current through a plugboard, a set of rotating wheels called rotors, and a reflector, then back again to light the encrypted letter on a lamp board.
+The rotors turned after every key press, so the same letter encrypted differently each time.
+Polish codebreakers first broke Enigma in the 1930s.
+British codebreakers at Bletchley Park built on their work. They used electromechanical machines called Bombes to search for the daily settings, often by guessing a phrase that was likely to appear in a message.
+
+This project is a Rust terminal app that encrypts a message with an Enigma I simulator, searches its rotor settings, and recovers the message.
 The app uses only the Rust standard library.
 
 The search uses a **crib**, a known phrase in the plaintext.
